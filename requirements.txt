@@ -1,0 +1,15 @@
+torch
+segmentation-models-pytorch
+numpy
+pandas
+scipy
+scikit-image
+rasterio
+matplotlib
+pillow
+google-cloud-bigquery
+google-cloud-storage
+db-dtypes
+huggingface_hub>=1.3,<2.0
+streamlit
+ipython
